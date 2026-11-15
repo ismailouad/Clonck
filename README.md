@@ -18,8 +18,6 @@ Download **`Clonck-1.0.0-macOS.zip`** from the [Releases](../../releases) page:
 2. Because the build is ad-hoc signed without Apple notarization, if macOS Gatekeeper blocks first launch, right-click `Clonck.app` → **Open** (or run `xattr -cr /Applications/Clonck.app`).
 3. On first launch, click **Grant Access** in the Clonck popover to enable Clonck in **System Settings → Privacy & Security → Accessibility**.
 
-> Note: Whenever you replace an ad-hoc signed build with a new local build, remove (`−`) the old Clonck entry in System Settings → Accessibility and re-toggle/re-add the updated app if macOS stops delivering global keystrokes.
-
 ## Building from Source
 
 ```bash
