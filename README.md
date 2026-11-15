@@ -19,7 +19,7 @@ Download **`Clonck-1.0.0-macOS.zip`** from the [Releases](../../releases) page:
 3. On first launch, click **Grant Access** in the Clonck popover to enable Clonck in **System Settings → Privacy & Security → Accessibility**.
 
 ## Building from Source
-
+in your terminal:
 ```bash
 # Run unit tests
 swift test
